@@ -1,0 +1,6 @@
+{
+  "name": "Apex Pitch",
+  "description": "Offline-first 3D-perspective football game with DLS-style controls, Career Mode, local LAN multiplayer, 14+ leagues, and all 211 FIFA national teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

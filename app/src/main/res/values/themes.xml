@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ApexPitch" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/stadium_midnight</item>
+    </style>
+</resources>
